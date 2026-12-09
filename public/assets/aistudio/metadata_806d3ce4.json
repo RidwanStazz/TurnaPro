@@ -1,0 +1,6 @@
+{
+  "name": "TurnaPro — Universal Tournament & Live Score Manager",
+  "description": "Manajer turnamen olahraga dan esports universal dengan undian roulette, bagan bracket otomatis, klasemen liga, panel live score operator, dan mode broadcast TV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
